@@ -1,0 +1,47 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Build files
+build/
+dist/
+Output/
+*.spec.bak
+
+# Sensor service build
+sensor-service/bin/
+sensor-service/obj/
+
+# Local data and secrets
+.env
+.env.*
+github_token.txt
+control_token.txt
+control_settings.json
+
+# Backups
+*.bak
+*.bak*
+*.backup*
+*.before_*
+app.py.backup*
+tray.py.bak*
+index_before_sidebar.html
+
+# Local and temporary files
+*.log
+*.tmp
+*.old
+startup_backup/
+.DS_Store
+Thumbs.db
+
+sensor-service/publish/
+
+fix_cpu.py
+fix_gpu_avg.py
+fix_gpu_power.py
+fix_html.py

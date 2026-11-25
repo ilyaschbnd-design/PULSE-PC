@@ -1,0 +1,5 @@
+[
+  {"name":"Проводник","path":"explorer.exe","args":[]},
+  {"name":"Блокнот","path":"notepad.exe","args":[]},
+  {"name":"Калькулятор","path":"calc.exe","args":[]}
+]
